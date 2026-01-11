@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>BOOSE Interpreter Documentation | mysite </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="BOOSE Interpreter Documentation | mysite ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/ASE2025repos/ase-boose-assignment-spandanxbhattarai/blob/main/Medium Scale Engineering Project/docfx_project/README.md/#L1">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="mysite">
+            mysite
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+<h1 id="boose-interpreter-documentation">BOOSE Interpreter Documentation</h1>
+
+<p>This directory contains the DocFX documentation project for the BOOSE Interpreter application.</p>
+<h2 id="prerequisites">Prerequisites</h2>
+<p>Install DocFX globally:</p>
+<pre><code class="lang-bash">dotnet tool install -g docfx
+</code></pre>
+<p>Or update if already installed:</p>
+<pre><code class="lang-bash">dotnet tool update -g docfx
+</code></pre>
+<h2 id="building-documentation">Building Documentation</h2>
+<h3 id="step-1-build-the-project">Step 1: Build the Project</h3>
+<p>First, build your project to generate the XML documentation file:</p>
+<pre><code class="lang-bash">cd &quot;Medium Scale Engineering Project&quot;
+dotnet build -c Release
+</code></pre>
+<h3 id="step-2-generate-documentation">Step 2: Generate Documentation</h3>
+<p>Navigate to the documentation folder and run DocFX:</p>
+<pre><code class="lang-bash">cd docfx_project
+docfx metadata
+docfx build
+</code></pre>
+<h3 id="step-3-view-documentation">Step 3: View Documentation</h3>
+<p>Serve the documentation locally:</p>
+<pre><code class="lang-bash">docfx serve _site
+</code></pre>
+<p>Then open your browser to: <code>http://localhost:8080</code></p>
+<h2 id="quick-commands">Quick Commands</h2>
+<h3 id="full-build-and-serve">Full Build and Serve</h3>
+<pre><code class="lang-bash"># From the docfx_project directory
+docfx metadata &amp;&amp; docfx build &amp;&amp; docfx serve _site
+</code></pre>
+<h3 id="rebuild-everything">Rebuild Everything</h3>
+<pre><code class="lang-bash">docfx metadata --force
+docfx build --force
+</code></pre>
+<h2 id="documentation-structure">Documentation Structure</h2>
+<pre><code>docfx_project/
+??? docfx.json          # DocFX configuration
+??? index.md # Documentation home page
+??? toc.yml   # Top-level table of contents
+??? articles/           # User guides and tutorials
+?   ??? getting-started.md
+?   ??? user-guide.md
+?   ??? toc.yml
+??? api/          # Auto-generated API docs
+?   ??? index.md
+??? _site/             # Generated HTML (after build)
+</code></pre>
+<h2 id="whats-included">What's Included</h2>
+<h3 id="1-home-page-indexmd">1. Home Page (<code>index.md</code>)</h3>
+<ul>
+<li>Overview of the BOOSE Interpreter</li>
+<li>Key features</li>
+<li>Quick start guide</li>
+<li>Supported commands</li>
+</ul>
+<h3 id="2-getting-started-guide">2. Getting Started Guide</h3>
+<ul>
+<li>Installation instructions</li>
+<li>First program tutorial</li>
+<li>Common tasks</li>
+<li>Tips for beginners</li>
+</ul>
+<h3 id="3-user-guide">3. User Guide</h3>
+<ul>
+<li>Complete UI component reference</li>
+<li>Canvas coordinate system</li>
+<li>All BOOSE commands</li>
+<li>Programming features (variables, loops, methods)</li>
+<li>File format details</li>
+<li>Error handling</li>
+<li>Troubleshooting</li>
+</ul>
+<h3 id="4-api-documentation">4. API Documentation</h3>
+<ul>
+<li>Auto-generated from XML comments</li>
+<li>Complete class reference</li>
+<li>Method signatures and descriptions</li>
+<li>Parameter documentation</li>
+</ul>
+<h2 id="customization">Customization</h2>
+<h3 id="changing-theme">Changing Theme</h3>
+<p>Edit <code>docfx.json</code> and modify the <code>template</code> array:</p>
+<pre><code class="lang-json">&quot;template&quot;: [
+  &quot;default&quot;,
+  &quot;modern&quot;
+]
+</code></pre>
+<h3 id="adding-new-articles">Adding New Articles</h3>
+<ol>
+<li>Create a new <code>.md</code> file in <code>articles/</code></li>
+<li>Add entry to <code>articles/toc.yml</code></li>
+<li>Rebuild documentation</li>
+</ol>
+<h3 id="updating-api-docs">Updating API Docs</h3>
+<p>API documentation is generated from XML comments in your C# code. To update:</p>
+<ol>
+<li>Modify XML comments in source files</li>
+<li>Rebuild the project</li>
+<li>Run <code>docfx metadata</code> again</li>
+</ol>
+<h2 id="xml-documentation">XML Documentation</h2>
+<p>The project is configured to generate XML documentation automatically:</p>
+<pre><code class="lang-xml">&lt;GenerateDocumentationFile&gt;true&lt;/GenerateDocumentationFile&gt;
+&lt;DocumentationFile&gt;bin\$(Configuration)\$(TargetFramework)\Medium_Scale_Engineering_Project.xml&lt;/DocumentationFile&gt;
+</code></pre>
+<p>XML comments are added to all public members:</p>
+<ul>
+<li>Classes and interfaces</li>
+<li>Methods and constructors</li>
+<li>Properties and fields</li>
+<li>Parameters and return values</li>
+</ul>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<h3 id="docfx-command-not-found">&quot;docfx: command not found&quot;</h3>
+<p>Ensure DocFX is installed:</p>
+<pre><code class="lang-bash">dotnet tool install -g docfx
+</code></pre>
+<h3 id="xml-documentation-not-generated">XML Documentation Not Generated</h3>
+<p>Verify your project builds successfully:</p>
+<pre><code class="lang-bash">dotnet build -c Release
+</code></pre>
+<p>Check that the XML file exists at:</p>
+<pre><code>Medium Scale Engineering Project/bin/Release/net8.0-windows/Medium_Scale_Engineering_Project.xml
+</code></pre>
+<h3 id="api-documentation-empty">API Documentation Empty</h3>
+<p>Make sure:</p>
+<ol>
+<li>XML documentation file is generated</li>
+<li>Path in <code>docfx.json</code> is correct</li>
+<li>Run <code>docfx metadata</code> before <code>docfx build</code></li>
+</ol>
+<h3 id="changes-not-appearing">Changes Not Appearing</h3>
+<p>Use force rebuild:</p>
+<pre><code class="lang-bash">docfx build --force
+</code></pre>
+<p>Or delete the <code>_site</code> folder and rebuild.</p>
+<h2 id="publishing">Publishing</h2>
+<h3 id="github-pages">GitHub Pages</h3>
+<ol>
+<li>Build documentation: <code>docfx build</code></li>
+<li>Copy <code>_site</code> folder contents to your GitHub Pages repository</li>
+<li>Push to GitHub</li>
+</ol>
+<h3 id="static-web-hosting">Static Web Hosting</h3>
+<p>Upload the contents of the <code>_site</code> folder to any static web host:</p>
+<ul>
+<li>Azure Static Web Apps</li>
+<li>Netlify</li>
+<li>Vercel</li>
+<li>AWS S3</li>
+</ul>
+<h2 id="maintenance">Maintenance</h2>
+<h3 id="regular-updates">Regular Updates</h3>
+<p>When you modify code:</p>
+<ol>
+<li>Update XML comments if needed</li>
+<li>Rebuild project: <code>dotnet build</code></li>
+<li>Regenerate docs: <code>docfx metadata &amp;&amp; docfx build</code></li>
+</ol>
+<h3 id="version-management">Version Management</h3>
+<p>Consider adding version information to <code>docfx.json</code>:</p>
+<pre><code class="lang-json">&quot;globalMetadata&quot;: {
+  &quot;appVersion&quot;: &quot;1.0.0&quot;
+}
+</code></pre>
+<h2 id="clean-documentation-style">Clean Documentation Style</h2>
+<p>This documentation follows a simple, clean approach:</p>
+<ul>
+<li>? Clear section headings</li>
+<li>? Concise descriptions</li>
+<li>? Practical examples</li>
+<li>? Easy navigation</li>
+<li>? Minimal complexity</li>
+<li>? Focus on usability</li>
+</ul>
+<h2 id="support">Support</h2>
+<p>For DocFX documentation and issues:</p>
+<ul>
+<li><a href="https://dotnet.github.io/docfx/">DocFX Documentation</a></li>
+<li><a href="https://github.com/dotnet/docfx">DocFX GitHub</a></li>
+</ul>
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/ASE2025repos/ase-boose-assignment-spandanxbhattarai/blob/main/Medium Scale Engineering Project/docfx_project/README.md/#L1" class="edit-link">Edit this page</a>
+        </div>
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

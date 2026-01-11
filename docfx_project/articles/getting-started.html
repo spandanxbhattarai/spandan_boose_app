@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Getting Started with BOOSE Interpreter | mysite </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Getting Started with BOOSE Interpreter | mysite ">
+      
+      
+      <link rel="icon" href="../../favicon.ico">
+      <link rel="stylesheet" href="../../public/docfx.min.css">
+      <link rel="stylesheet" href="../../public/main.css">
+      <meta name="docfx:navrel" content="../../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/ASE2025repos/ase-boose-assignment-spandanxbhattarai/blob/main/Medium Scale Engineering Project/docfx_project/articles/getting-started.md/#L1">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../../index.html">
+            <img id="logo" class="svg" src="../../logo.svg" alt="mysite">
+            mysite
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+<h1 id="getting-started-with-boose-interpreter">Getting Started with BOOSE Interpreter</h1>
+
+<h2 id="installation">Installation</h2>
+<ol>
+<li>Ensure you have .NET 8.0 Runtime installed</li>
+<li>Open the solution in Visual Studio 2022</li>
+<li>Build and run the application</li>
+</ol>
+<h2 id="first-steps">First Steps</h2>
+<h3 id="writing-your-first-program">Writing Your First Program</h3>
+<ol>
+<li>Launch the application</li>
+<li>In the multi-line editor, type:
+<pre><code>circle 50
+moveto 100 100
+rect 80 60
+</code></pre>
+</li>
+<li>Click the <strong>Run</strong> button</li>
+<li>Watch your shapes appear on the canvas!</li>
+</ol>
+<h3 id="using-single-line-mode">Using Single-Line Mode</h3>
+<p>Single-line mode is perfect for quick commands:</p>
+<ol>
+<li>Type a command in the single-line text box: <code>circle 30</code></li>
+<li>Press <strong>Enter</strong> to execute</li>
+<li>Use <strong>Up/Down arrows</strong> to navigate command history</li>
+</ol>
+<h3 id="understanding-the-canvas">Understanding the Canvas</h3>
+<p>The canvas starts at position (0, 0) in the top-left corner:</p>
+<ul>
+<li>Use <code>moveto x y</code> to move the cursor</li>
+<li>Use <code>drawto x y</code> to draw a line</li>
+<li>Shapes are drawn relative to the current cursor position</li>
+</ul>
+<h2 id="common-tasks">Common Tasks</h2>
+<h3 id="changing-colors">Changing Colors</h3>
+<pre><code>pen 255 0 0    # Red pen
+circle 40
+</code></pre>
+<h3 id="drawing-multiple-shapes">Drawing Multiple Shapes</h3>
+<pre><code>moveto 50 50
+circle 30
+moveto 150 50
+rect 60 40
+moveto 100 150
+drawto 200 200
+</code></pre>
+<h3 id="saving-your-work">Saving Your Work</h3>
+<ol>
+<li>Click <strong>File &gt; Save</strong></li>
+<li>Choose a location and filename</li>
+<li>Your code, output, and canvas image are saved together</li>
+</ol>
+<h3 id="loading-a-saved-session">Loading a Saved Session</h3>
+<ol>
+<li>Click <strong>File &gt; Load</strong></li>
+<li>Select a <code>.boose</code> file</li>
+<li>Everything is restored exactly as saved</li>
+</ol>
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Only use <strong>one editor at a time</strong> (single-line OR multi-line)</li>
+<li>Use <strong>File &gt; Check</strong> to validate syntax without running</li>
+<li>The debug output box shows execution status and errors</li>
+<li>Clear the canvas with <strong>File &gt; Clear</strong> or <strong>File &gt; New</strong></li>
+</ul>
+<h2 id="next-steps">Next Steps</h2>
+<ul>
+<li>Explore the <a href="user-guide.html">User Guide</a> for advanced features</li>
+<li>Check the <a href="../api/index.html">API Documentation</a> for technical details</li>
+</ul>
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/ASE2025repos/ase-boose-assignment-spandanxbhattarai/blob/main/Medium Scale Engineering Project/docfx_project/articles/getting-started.md/#L1" class="edit-link">Edit this page</a>
+        </div>
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

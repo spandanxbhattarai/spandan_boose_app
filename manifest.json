@@ -1,0 +1,263 @@
+{
+  "source_base_path": "C:/Users/Predator/source/repos/ase-boose-assignment-spandanxbhattarai/Medium Scale Engineering Project",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "MOVETO_FIX_README.md",
+      "output": {
+        ".html": {
+          "relative_path": "MOVETO_FIX_README.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docfx_project/README.md",
+      "output": {
+        ".html": {
+          "relative_path": "docfx_project/README.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "docfx_project/api/Medium_Scale_Engineering_Project.Canvas.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Medium_Scale_Engineering_Project.Canvas",
+      "Summary": "<p sourcefile=\"docfx_project/api/Medium_Scale_Engineering_Project.Canvas.yml\" sourcestartlinenumber=\"1\">Canvas class that draws shapes and lines on a WinForms Panel.\nImplements the ICanvas interface from BOOSE.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "docfx_project/api/Medium_Scale_Engineering_Project.Commandfactory.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docfx_project/api/Medium_Scale_Engineering_Project.Commandfactory.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Medium_Scale_Engineering_Project.Commandfactory",
+      "Summary": "<p sourcefile=\"docfx_project/api/Medium_Scale_Engineering_Project.Commandfactory.yml\" sourcestartlinenumber=\"1\">Custom command factory that extends BOOSE's CommandFactory.\nHandles command creation with enhanced error handling and user-friendly messages.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "docfx_project/api/Medium_Scale_Engineering_Project.Form1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docfx_project/api/Medium_Scale_Engineering_Project.Form1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Medium_Scale_Engineering_Project.Form1",
+      "Summary": "<p sourcefile=\"docfx_project/api/Medium_Scale_Engineering_Project.Form1.yml\" sourcestartlinenumber=\"1\">Main form for the BOOSE interpreter application.\nProvides a user interface for writing, running, and validating BOOSE code.\nSupports both multi-line and single-line command entry, file operations, and canvas visualization.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "docfx_project/api/Medium_Scale_Engineering_Project.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docfx_project/api/Medium_Scale_Engineering_Project.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Medium_Scale_Engineering_Project",
+      "Summary": null
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docfx_project/api/index.md",
+      "output": {
+        ".html": {
+          "relative_path": "docfx_project/api/index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docfx_project/api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docfx_project/api/toc.html"
+        },
+        ".json": {
+          "relative_path": "docfx_project/api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docfx_project/articles/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docfx_project/articles/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docfx_project/articles/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docfx_project/articles/toc.html"
+        },
+        ".json": {
+          "relative_path": "docfx_project/articles/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docfx_project/articles/user-guide.md",
+      "output": {
+        ".html": {
+          "relative_path": "docfx_project/articles/user-guide.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docfx_project/docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docfx_project/docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docfx_project/docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docfx_project/docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docfx_project/docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docfx_project/docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docfx_project/docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docfx_project/index.md",
+      "output": {
+        ".html": {
+          "relative_path": "docfx_project/index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docfx_project/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docfx_project/toc.html"
+        },
+        ".json": {
+          "relative_path": "docfx_project/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "y/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "y/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "y/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "y/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "y/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "y/toc.html"
+        },
+        ".json": {
+          "relative_path": "y/toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

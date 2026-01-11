@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>MoveTo Coordinate Restriction Fix | mysite </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="MoveTo Coordinate Restriction Fix | mysite ">
+      
+      
+      <link rel="icon" href="favicon.ico">
+      <link rel="stylesheet" href="public/docfx.min.css">
+      <link rel="stylesheet" href="public/main.css">
+      <meta name="docfx:navrel" content="toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/ASE2025repos/ase-boose-assignment-spandanxbhattarai/blob/main/Medium Scale Engineering Project/MOVETO_FIX_README.md/#L1">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="index.html">
+            <img id="logo" class="svg" src="logo.svg" alt="mysite">
+            mysite
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+
+      <div class="content">
+        <div class="actionbar">
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+<h1 id="moveto-coordinate-restriction-fix">MoveTo Coordinate Restriction Fix</h1>
+
+<h2 id="problem">Problem</h2>
+<p>BOOSE library has built-in restrictions that prevent <code>moveto</code>, <code>drawto</code>, <code>int</code>, <code>for</code>, and <code>circle</code> commands from accepting values greater than certain limits (e.g., coordinates &gt; 100, radius &gt; 100).</p>
+<h2 id="solution">Solution</h2>
+<p>Created custom command implementations that bypass BOOSE's restrictions:</p>
+<h3 id="files-created">Files Created</h3>
+<ol>
+<li><strong>MoveToCommand.cs</strong> - Custom moveto command without coordinate restrictions</li>
+<li><strong>DrawToCommand.cs</strong> - Custom drawto command without coordinate restrictions</li>
+<li><strong>IntCommand.cs</strong> - Custom int declaration command without value restrictions</li>
+<li><strong>ForCommand.cs</strong> - Custom for loop command without iteration restrictions</li>
+<li><strong>CircleCommand.cs</strong> - Custom circle command without radius restrictions</li>
+<li><strong>CustomCommandTests.cs</strong> - Comprehensive unit tests verifying all fixes work</li>
+</ol>
+<h3 id="files-modified">Files Modified</h3>
+<ol>
+<li><strong>Commandfactory.cs</strong> - Updated to return custom commands for <code>moveto</code>, <code>drawto</code>, <code>int</code>, <code>for</code>, and <code>circle</code></li>
+<li><strong>Form1.cs</strong> - Updated to set canvas for all new custom commands</li>
+<li><strong>Canvas.cs</strong> - Added debug logging to MoveTo and DrawTo methods</li>
+</ol>
+<h2 id="how-it-works">How It Works</h2>
+<h3 id="custom-commands">Custom Commands</h3>
+<p>The custom commands (<code>MoveToCommand</code>, <code>DrawToCommand</code>, <code>IntCommand</code>, <code>ForCommand</code>, <code>CircleCommand</code>):</p>
+<ul>
+<li>Implement the <code>ICommand</code> interface from BOOSE</li>
+<li>Parse parameters without applying BOOSE's built-in restrictions</li>
+<li>Call the Canvas or VariableManager methods directly, bypassing BOOSE's validation</li>
+<li>Support multiple parameter formats (e.g., &quot;x,y&quot; and &quot;x y&quot; for coordinates)</li>
+<li>Integrate seamlessly with ControlFlowPreprocessor for loop expansion</li>
+</ul>
+<h3 id="command-factory-integration">Command Factory Integration</h3>
+<p>The <code>Commandfactory.MakeCommand()</code> method now checks for:</p>
+<pre><code class="lang-csharp">if (lowerName == &quot;moveto&quot;) return new MoveToCommand();
+if (lowerName == &quot;drawto&quot;) return new DrawToCommand();
+if (lowerName == &quot;int&quot;) return new IntCommand();
+if (lowerName == &quot;for&quot;) return new ForCommand();
+if (lowerName == &quot;circle&quot;) return new CircleCommand();
+</code></pre>
+<p>This intercepts the command creation before BOOSE's restricted commands are used.</p>
+<h3 id="canvas-and-variablemanager-setup">Canvas and VariableManager Setup</h3>
+<p>Before parsing and running code, the canvas is set for all custom commands:</p>
+<pre><code class="lang-csharp">WriteCommand.SetCanvas(canvas);
+MoveToCommand.SetCanvas(canvas);
+DrawToCommand.SetCanvas(canvas);
+IntCommand.SetCanvas(canvas);
+ForCommand.SetCanvas(canvas);
+CircleCommand.SetCanvas(canvas);
+</code></pre>
+<h2 id="usage">Usage</h2>
+<p>You can now use large values freely for all commands:</p>
+<h3 id="movement-commands-with-large-coordinates">Movement Commands with Large Coordinates</h3>
+<pre><code class="lang-boose">moveto 200,150
+circle 50
+
+moveto 400,300
+rect 100,80
+
+drawto 500,400
+</code></pre>
+<h3 id="circle-commands-with-large-radius">Circle Commands with Large Radius</h3>
+<pre><code class="lang-boose">circle 150        # Large radius
+circle 200 true         # Large filled circle
+circle 500        # Very large radius
+
+# With variables
+int radius = 250
+circle radius
+
+# In loops
+for i 50 to 300
+    circle i
+endfor
+</code></pre>
+<h3 id="variable-declarations-with-large-values">Variable Declarations with Large Values</h3>
+<pre><code class="lang-boose">int x = 5000
+int y = 3000
+int bigNumber = 999999
+</code></pre>
+<h3 id="for-loops-with-large-ranges">For Loops with Large Ranges</h3>
+<pre><code class="lang-boose">for i 1 to 1000
+  moveto i,i
+endfor
+
+for counter 100 to 500
+    circle counter
+endfor
+</code></pre>
+<h3 id="combined-usage">Combined Usage</h3>
+<pre><code class="lang-boose">int startX = 200
+int startY = 150
+int size = 500
+int radius = 150
+
+moveto startX,startY
+circle radius
+
+for i 1 to 10
+    int posX = 100
+ int posY = i
+    moveto posX,posY
+    circle size
+    drawto 600,400
+endfor
+</code></pre>
+<h2 id="testing">Testing</h2>
+<p>Run the <code>CustomCommandTests</code> test class to verify all functionality:</p>
+<h3 id="movement-tests">Movement Tests</h3>
+<ul>
+<li><code>TestMoveTo_LargeCoordinates</code> - Tests moveto with coordinates &gt; 100</li>
+<li><code>TestDrawTo_LargeCoordinates</code> - Tests drawto with coordinates &gt; 100</li>
+<li><code>TestComplexDrawing_LargeCoordinates</code> - Tests complex drawings with large coordinates</li>
+</ul>
+<h3 id="variable-tests">Variable Tests</h3>
+<ul>
+<li><code>TestIntCommand_LargeValues</code> - Tests int declarations with large values</li>
+</ul>
+<h3 id="loop-tests">Loop Tests</h3>
+<ul>
+<li><code>TestForCommand_LargeIterations</code> - Tests for loops with large iteration ranges</li>
+</ul>
+<h3 id="circle-tests">Circle Tests</h3>
+<ul>
+<li><code>TestCircleCommand_LargeRadius</code> - Tests circle with radius &gt; 100</li>
+<li><code>TestCircleCommand_FilledLargeRadius</code> - Tests filled circle with large radius</li>
+<li><code>TestCircleCommand_WithVariableRadius</code> - Tests circle using variable for radius</li>
+<li><code>TestCircleCommand_InLoopWithIncreasingRadius</code> - Tests circles in loop with increasing radius</li>
+</ul>
+<h3 id="integration-tests">Integration Tests</h3>
+<ul>
+<li><code>TestAllCustomCommands_LargeValues</code> - Tests all custom commands working together</li>
+</ul>
+<h2 id="panel-size">Panel Size</h2>
+<p>The output panel in Form1.Designer.cs is sized at 650x350 pixels, which supports coordinates well beyond the previous 100-unit limit. You can increase the panel size if needed for even larger drawings.</p>
+<h2 id="architecture-notes">Architecture Notes</h2>
+<h3 id="circlecommand-integration">CircleCommand Integration</h3>
+<ul>
+<li>Works with <code>Canvas.Circle()</code> method directly</li>
+<li>Supports formats: <code>circle radius</code> and <code>circle radius filled</code></li>
+<li>No restrictions on radius size (within canvas bounds)</li>
+<li>Filled parameter is optional (defaults to false)</li>
+<li>Works seamlessly with variables and loops</li>
+</ul>
+<h3 id="intcommand-integration">IntCommand Integration</h3>
+<ul>
+<li>Works with <code>VariableManager</code> using <code>SetInt()</code> method</li>
+<li>Supports formats: <code>int x</code>, <code>int x 100</code>, <code>int x = 100</code></li>
+<li>No restrictions on integer values (within int32 range)</li>
+<li>Variables are automatically available for substitution in other commands</li>
+</ul>
+<h3 id="forcommand-integration">ForCommand Integration</h3>
+<ul>
+<li>Works with <code>ControlFlowPreprocessor</code> for loop expansion</li>
+<li>Sets loop variable using <code>VariableManager.SetInt()</code></li>
+<li>Supports format: <code>for variable start to end</code></li>
+<li>No restrictions on iteration ranges</li>
+<li>Loop body is expanded before execution</li>
+</ul>
+<h3 id="preprocessor-pipeline">Preprocessor Pipeline</h3>
+<ol>
+<li><strong>ControlFlowPreprocessor</strong> expands for/while/if constructs</li>
+<li><strong>VariablePreprocessor</strong> substitutes variable values</li>
+<li><strong>Parser</strong> processes the expanded BOOSE code</li>
+<li>Custom commands bypass BOOSE restrictions during execution</li>
+</ol>
+<h2 id="notes">Notes</h2>
+<ul>
+<li>The restrictions were coming from the BOOSE library, not from your Canvas or VariableManager implementations</li>
+<li>This solution maintains full compatibility with all other BOOSE commands</li>
+<li>The custom commands use the same underlying methods as before, just bypass the parameter validation</li>
+<li>For loops are expanded by ControlFlowPreprocessor, so ForCommand.Execute() serves as a fallback</li>
+<li>All custom commands include comprehensive debug logging for troubleshooting</li>
+<li>Circle radius can now be any positive integer value (previously limited to ? 100)</li>
+</ul>
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/ASE2025repos/ase-boose-assignment-spandanxbhattarai/blob/main/Medium Scale Engineering Project/MOVETO_FIX_README.md/#L1" class="edit-link">Edit this page</a>
+        </div>
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

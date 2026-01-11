@@ -1,0 +1,361 @@
+### YamlMime:XRefMap
+sorted: true
+references:
+- uid: Medium_Scale_Engineering_Project
+  name: Medium_Scale_Engineering_Project
+  href: docfx_project/api/Medium_Scale_Engineering_Project.html
+  commentId: N:Medium_Scale_Engineering_Project
+  fullName: Medium_Scale_Engineering_Project
+  nameWithType: Medium_Scale_Engineering_Project
+- uid: Medium_Scale_Engineering_Project.Canvas
+  name: Canvas
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html
+  commentId: T:Medium_Scale_Engineering_Project.Canvas
+  fullName: Medium_Scale_Engineering_Project.Canvas
+  nameWithType: Canvas
+- uid: Medium_Scale_Engineering_Project.Canvas.#ctor(System.Windows.Forms.Panel)
+  name: Canvas(Panel)
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas__ctor_System_Windows_Forms_Panel_
+  commentId: M:Medium_Scale_Engineering_Project.Canvas.#ctor(System.Windows.Forms.Panel)
+  name.vb: New(Panel)
+  fullName: Medium_Scale_Engineering_Project.Canvas.Canvas(System.Windows.Forms.Panel)
+  fullName.vb: Medium_Scale_Engineering_Project.Canvas.New(System.Windows.Forms.Panel)
+  nameWithType: Canvas.Canvas(Panel)
+  nameWithType.vb: Canvas.New(Panel)
+- uid: Medium_Scale_Engineering_Project.Canvas.#ctor*
+  name: Canvas
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas__ctor_
+  commentId: Overload:Medium_Scale_Engineering_Project.Canvas.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Medium_Scale_Engineering_Project.Canvas.Canvas
+  fullName.vb: Medium_Scale_Engineering_Project.Canvas.New
+  nameWithType: Canvas.Canvas
+  nameWithType.vb: Canvas.New
+- uid: Medium_Scale_Engineering_Project.Canvas.Circle(System.Int32,System.Boolean)
+  name: Circle(int, bool)
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_Circle_System_Int32_System_Boolean_
+  commentId: M:Medium_Scale_Engineering_Project.Canvas.Circle(System.Int32,System.Boolean)
+  name.vb: Circle(Integer, Boolean)
+  fullName: Medium_Scale_Engineering_Project.Canvas.Circle(int, bool)
+  fullName.vb: Medium_Scale_Engineering_Project.Canvas.Circle(Integer, Boolean)
+  nameWithType: Canvas.Circle(int, bool)
+  nameWithType.vb: Canvas.Circle(Integer, Boolean)
+- uid: Medium_Scale_Engineering_Project.Canvas.Circle*
+  name: Circle
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_Circle_
+  commentId: Overload:Medium_Scale_Engineering_Project.Canvas.Circle
+  isSpec: "True"
+  fullName: Medium_Scale_Engineering_Project.Canvas.Circle
+  nameWithType: Canvas.Circle
+- uid: Medium_Scale_Engineering_Project.Canvas.Clear
+  name: Clear()
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_Clear
+  commentId: M:Medium_Scale_Engineering_Project.Canvas.Clear
+  fullName: Medium_Scale_Engineering_Project.Canvas.Clear()
+  nameWithType: Canvas.Clear()
+- uid: Medium_Scale_Engineering_Project.Canvas.Clear*
+  name: Clear
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_Clear_
+  commentId: Overload:Medium_Scale_Engineering_Project.Canvas.Clear
+  isSpec: "True"
+  fullName: Medium_Scale_Engineering_Project.Canvas.Clear
+  nameWithType: Canvas.Clear
+- uid: Medium_Scale_Engineering_Project.Canvas.DrawTo(System.Int32,System.Int32)
+  name: DrawTo(int, int)
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_DrawTo_System_Int32_System_Int32_
+  commentId: M:Medium_Scale_Engineering_Project.Canvas.DrawTo(System.Int32,System.Int32)
+  name.vb: DrawTo(Integer, Integer)
+  fullName: Medium_Scale_Engineering_Project.Canvas.DrawTo(int, int)
+  fullName.vb: Medium_Scale_Engineering_Project.Canvas.DrawTo(Integer, Integer)
+  nameWithType: Canvas.DrawTo(int, int)
+  nameWithType.vb: Canvas.DrawTo(Integer, Integer)
+- uid: Medium_Scale_Engineering_Project.Canvas.DrawTo*
+  name: DrawTo
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_DrawTo_
+  commentId: Overload:Medium_Scale_Engineering_Project.Canvas.DrawTo
+  isSpec: "True"
+  fullName: Medium_Scale_Engineering_Project.Canvas.DrawTo
+  nameWithType: Canvas.DrawTo
+- uid: Medium_Scale_Engineering_Project.Canvas.ExportBase64
+  name: ExportBase64()
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_ExportBase64
+  commentId: M:Medium_Scale_Engineering_Project.Canvas.ExportBase64
+  fullName: Medium_Scale_Engineering_Project.Canvas.ExportBase64()
+  nameWithType: Canvas.ExportBase64()
+- uid: Medium_Scale_Engineering_Project.Canvas.ExportBase64*
+  name: ExportBase64
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_ExportBase64_
+  commentId: Overload:Medium_Scale_Engineering_Project.Canvas.ExportBase64
+  isSpec: "True"
+  fullName: Medium_Scale_Engineering_Project.Canvas.ExportBase64
+  nameWithType: Canvas.ExportBase64
+- uid: Medium_Scale_Engineering_Project.Canvas.ImportBase64(System.String)
+  name: ImportBase64(string)
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_ImportBase64_System_String_
+  commentId: M:Medium_Scale_Engineering_Project.Canvas.ImportBase64(System.String)
+  name.vb: ImportBase64(String)
+  fullName: Medium_Scale_Engineering_Project.Canvas.ImportBase64(string)
+  fullName.vb: Medium_Scale_Engineering_Project.Canvas.ImportBase64(String)
+  nameWithType: Canvas.ImportBase64(string)
+  nameWithType.vb: Canvas.ImportBase64(String)
+- uid: Medium_Scale_Engineering_Project.Canvas.ImportBase64*
+  name: ImportBase64
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_ImportBase64_
+  commentId: Overload:Medium_Scale_Engineering_Project.Canvas.ImportBase64
+  isSpec: "True"
+  fullName: Medium_Scale_Engineering_Project.Canvas.ImportBase64
+  nameWithType: Canvas.ImportBase64
+- uid: Medium_Scale_Engineering_Project.Canvas.MoveTo(System.Int32,System.Int32)
+  name: MoveTo(int, int)
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_MoveTo_System_Int32_System_Int32_
+  commentId: M:Medium_Scale_Engineering_Project.Canvas.MoveTo(System.Int32,System.Int32)
+  name.vb: MoveTo(Integer, Integer)
+  fullName: Medium_Scale_Engineering_Project.Canvas.MoveTo(int, int)
+  fullName.vb: Medium_Scale_Engineering_Project.Canvas.MoveTo(Integer, Integer)
+  nameWithType: Canvas.MoveTo(int, int)
+  nameWithType.vb: Canvas.MoveTo(Integer, Integer)
+- uid: Medium_Scale_Engineering_Project.Canvas.MoveTo*
+  name: MoveTo
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_MoveTo_
+  commentId: Overload:Medium_Scale_Engineering_Project.Canvas.MoveTo
+  isSpec: "True"
+  fullName: Medium_Scale_Engineering_Project.Canvas.MoveTo
+  nameWithType: Canvas.MoveTo
+- uid: Medium_Scale_Engineering_Project.Canvas.PenColour
+  name: PenColour
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_PenColour
+  commentId: P:Medium_Scale_Engineering_Project.Canvas.PenColour
+  fullName: Medium_Scale_Engineering_Project.Canvas.PenColour
+  nameWithType: Canvas.PenColour
+- uid: Medium_Scale_Engineering_Project.Canvas.PenColour*
+  name: PenColour
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_PenColour_
+  commentId: Overload:Medium_Scale_Engineering_Project.Canvas.PenColour
+  isSpec: "True"
+  fullName: Medium_Scale_Engineering_Project.Canvas.PenColour
+  nameWithType: Canvas.PenColour
+- uid: Medium_Scale_Engineering_Project.Canvas.RealClear
+  name: RealClear()
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_RealClear
+  commentId: M:Medium_Scale_Engineering_Project.Canvas.RealClear
+  fullName: Medium_Scale_Engineering_Project.Canvas.RealClear()
+  nameWithType: Canvas.RealClear()
+- uid: Medium_Scale_Engineering_Project.Canvas.RealClear*
+  name: RealClear
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_RealClear_
+  commentId: Overload:Medium_Scale_Engineering_Project.Canvas.RealClear
+  isSpec: "True"
+  fullName: Medium_Scale_Engineering_Project.Canvas.RealClear
+  nameWithType: Canvas.RealClear
+- uid: Medium_Scale_Engineering_Project.Canvas.Rect(System.Int32,System.Int32,System.Boolean)
+  name: Rect(int, int, bool)
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_Rect_System_Int32_System_Int32_System_Boolean_
+  commentId: M:Medium_Scale_Engineering_Project.Canvas.Rect(System.Int32,System.Int32,System.Boolean)
+  name.vb: Rect(Integer, Integer, Boolean)
+  fullName: Medium_Scale_Engineering_Project.Canvas.Rect(int, int, bool)
+  fullName.vb: Medium_Scale_Engineering_Project.Canvas.Rect(Integer, Integer, Boolean)
+  nameWithType: Canvas.Rect(int, int, bool)
+  nameWithType.vb: Canvas.Rect(Integer, Integer, Boolean)
+- uid: Medium_Scale_Engineering_Project.Canvas.Rect*
+  name: Rect
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_Rect_
+  commentId: Overload:Medium_Scale_Engineering_Project.Canvas.Rect
+  isSpec: "True"
+  fullName: Medium_Scale_Engineering_Project.Canvas.Rect
+  nameWithType: Canvas.Rect
+- uid: Medium_Scale_Engineering_Project.Canvas.Rectangle(System.Int32,System.Int32,System.Boolean)
+  name: Rectangle(int, int, bool)
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_Rectangle_System_Int32_System_Int32_System_Boolean_
+  commentId: M:Medium_Scale_Engineering_Project.Canvas.Rectangle(System.Int32,System.Int32,System.Boolean)
+  name.vb: Rectangle(Integer, Integer, Boolean)
+  fullName: Medium_Scale_Engineering_Project.Canvas.Rectangle(int, int, bool)
+  fullName.vb: Medium_Scale_Engineering_Project.Canvas.Rectangle(Integer, Integer, Boolean)
+  nameWithType: Canvas.Rectangle(int, int, bool)
+  nameWithType.vb: Canvas.Rectangle(Integer, Integer, Boolean)
+- uid: Medium_Scale_Engineering_Project.Canvas.Rectangle*
+  name: Rectangle
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_Rectangle_
+  commentId: Overload:Medium_Scale_Engineering_Project.Canvas.Rectangle
+  isSpec: "True"
+  fullName: Medium_Scale_Engineering_Project.Canvas.Rectangle
+  nameWithType: Canvas.Rectangle
+- uid: Medium_Scale_Engineering_Project.Canvas.Reset
+  name: Reset()
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_Reset
+  commentId: M:Medium_Scale_Engineering_Project.Canvas.Reset
+  fullName: Medium_Scale_Engineering_Project.Canvas.Reset()
+  nameWithType: Canvas.Reset()
+- uid: Medium_Scale_Engineering_Project.Canvas.Reset*
+  name: Reset
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_Reset_
+  commentId: Overload:Medium_Scale_Engineering_Project.Canvas.Reset
+  isSpec: "True"
+  fullName: Medium_Scale_Engineering_Project.Canvas.Reset
+  nameWithType: Canvas.Reset
+- uid: Medium_Scale_Engineering_Project.Canvas.Set(System.Int32,System.Int32)
+  name: Set(int, int)
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_Set_System_Int32_System_Int32_
+  commentId: M:Medium_Scale_Engineering_Project.Canvas.Set(System.Int32,System.Int32)
+  name.vb: Set(Integer, Integer)
+  fullName: Medium_Scale_Engineering_Project.Canvas.Set(int, int)
+  fullName.vb: Medium_Scale_Engineering_Project.Canvas.Set(Integer, Integer)
+  nameWithType: Canvas.Set(int, int)
+  nameWithType.vb: Canvas.Set(Integer, Integer)
+- uid: Medium_Scale_Engineering_Project.Canvas.Set*
+  name: Set
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_Set_
+  commentId: Overload:Medium_Scale_Engineering_Project.Canvas.Set
+  isSpec: "True"
+  fullName: Medium_Scale_Engineering_Project.Canvas.Set
+  nameWithType: Canvas.Set
+- uid: Medium_Scale_Engineering_Project.Canvas.SetColour(System.Int32,System.Int32,System.Int32)
+  name: SetColour(int, int, int)
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_SetColour_System_Int32_System_Int32_System_Int32_
+  commentId: M:Medium_Scale_Engineering_Project.Canvas.SetColour(System.Int32,System.Int32,System.Int32)
+  name.vb: SetColour(Integer, Integer, Integer)
+  fullName: Medium_Scale_Engineering_Project.Canvas.SetColour(int, int, int)
+  fullName.vb: Medium_Scale_Engineering_Project.Canvas.SetColour(Integer, Integer, Integer)
+  nameWithType: Canvas.SetColour(int, int, int)
+  nameWithType.vb: Canvas.SetColour(Integer, Integer, Integer)
+- uid: Medium_Scale_Engineering_Project.Canvas.SetColour*
+  name: SetColour
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_SetColour_
+  commentId: Overload:Medium_Scale_Engineering_Project.Canvas.SetColour
+  isSpec: "True"
+  fullName: Medium_Scale_Engineering_Project.Canvas.SetColour
+  nameWithType: Canvas.SetColour
+- uid: Medium_Scale_Engineering_Project.Canvas.Tri(System.Int32,System.Int32)
+  name: Tri(int, int)
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_Tri_System_Int32_System_Int32_
+  commentId: M:Medium_Scale_Engineering_Project.Canvas.Tri(System.Int32,System.Int32)
+  name.vb: Tri(Integer, Integer)
+  fullName: Medium_Scale_Engineering_Project.Canvas.Tri(int, int)
+  fullName.vb: Medium_Scale_Engineering_Project.Canvas.Tri(Integer, Integer)
+  nameWithType: Canvas.Tri(int, int)
+  nameWithType.vb: Canvas.Tri(Integer, Integer)
+- uid: Medium_Scale_Engineering_Project.Canvas.Tri*
+  name: Tri
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_Tri_
+  commentId: Overload:Medium_Scale_Engineering_Project.Canvas.Tri
+  isSpec: "True"
+  fullName: Medium_Scale_Engineering_Project.Canvas.Tri
+  nameWithType: Canvas.Tri
+- uid: Medium_Scale_Engineering_Project.Canvas.WriteText(System.String)
+  name: WriteText(string)
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_WriteText_System_String_
+  commentId: M:Medium_Scale_Engineering_Project.Canvas.WriteText(System.String)
+  name.vb: WriteText(String)
+  fullName: Medium_Scale_Engineering_Project.Canvas.WriteText(string)
+  fullName.vb: Medium_Scale_Engineering_Project.Canvas.WriteText(String)
+  nameWithType: Canvas.WriteText(string)
+  nameWithType.vb: Canvas.WriteText(String)
+- uid: Medium_Scale_Engineering_Project.Canvas.WriteText*
+  name: WriteText
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_WriteText_
+  commentId: Overload:Medium_Scale_Engineering_Project.Canvas.WriteText
+  isSpec: "True"
+  fullName: Medium_Scale_Engineering_Project.Canvas.WriteText
+  nameWithType: Canvas.WriteText
+- uid: Medium_Scale_Engineering_Project.Canvas.Xpos
+  name: Xpos
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_Xpos
+  commentId: P:Medium_Scale_Engineering_Project.Canvas.Xpos
+  fullName: Medium_Scale_Engineering_Project.Canvas.Xpos
+  nameWithType: Canvas.Xpos
+- uid: Medium_Scale_Engineering_Project.Canvas.Xpos*
+  name: Xpos
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_Xpos_
+  commentId: Overload:Medium_Scale_Engineering_Project.Canvas.Xpos
+  isSpec: "True"
+  fullName: Medium_Scale_Engineering_Project.Canvas.Xpos
+  nameWithType: Canvas.Xpos
+- uid: Medium_Scale_Engineering_Project.Canvas.Ypos
+  name: Ypos
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_Ypos
+  commentId: P:Medium_Scale_Engineering_Project.Canvas.Ypos
+  fullName: Medium_Scale_Engineering_Project.Canvas.Ypos
+  nameWithType: Canvas.Ypos
+- uid: Medium_Scale_Engineering_Project.Canvas.Ypos*
+  name: Ypos
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_Ypos_
+  commentId: Overload:Medium_Scale_Engineering_Project.Canvas.Ypos
+  isSpec: "True"
+  fullName: Medium_Scale_Engineering_Project.Canvas.Ypos
+  nameWithType: Canvas.Ypos
+- uid: Medium_Scale_Engineering_Project.Canvas.getBitmap
+  name: getBitmap()
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_getBitmap
+  commentId: M:Medium_Scale_Engineering_Project.Canvas.getBitmap
+  fullName: Medium_Scale_Engineering_Project.Canvas.getBitmap()
+  nameWithType: Canvas.getBitmap()
+- uid: Medium_Scale_Engineering_Project.Canvas.getBitmap*
+  name: getBitmap
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Canvas.html#Medium_Scale_Engineering_Project_Canvas_getBitmap_
+  commentId: Overload:Medium_Scale_Engineering_Project.Canvas.getBitmap
+  isSpec: "True"
+  fullName: Medium_Scale_Engineering_Project.Canvas.getBitmap
+  nameWithType: Canvas.getBitmap
+- uid: Medium_Scale_Engineering_Project.Commandfactory
+  name: Commandfactory
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Commandfactory.html
+  commentId: T:Medium_Scale_Engineering_Project.Commandfactory
+  fullName: Medium_Scale_Engineering_Project.Commandfactory
+  nameWithType: Commandfactory
+- uid: Medium_Scale_Engineering_Project.Commandfactory.MakeCommand(System.String)
+  name: MakeCommand(string)
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Commandfactory.html#Medium_Scale_Engineering_Project_Commandfactory_MakeCommand_System_String_
+  commentId: M:Medium_Scale_Engineering_Project.Commandfactory.MakeCommand(System.String)
+  name.vb: MakeCommand(String)
+  fullName: Medium_Scale_Engineering_Project.Commandfactory.MakeCommand(string)
+  fullName.vb: Medium_Scale_Engineering_Project.Commandfactory.MakeCommand(String)
+  nameWithType: Commandfactory.MakeCommand(string)
+  nameWithType.vb: Commandfactory.MakeCommand(String)
+- uid: Medium_Scale_Engineering_Project.Commandfactory.MakeCommand*
+  name: MakeCommand
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Commandfactory.html#Medium_Scale_Engineering_Project_Commandfactory_MakeCommand_
+  commentId: Overload:Medium_Scale_Engineering_Project.Commandfactory.MakeCommand
+  isSpec: "True"
+  fullName: Medium_Scale_Engineering_Project.Commandfactory.MakeCommand
+  nameWithType: Commandfactory.MakeCommand
+- uid: Medium_Scale_Engineering_Project.Form1
+  name: Form1
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Form1.html
+  commentId: T:Medium_Scale_Engineering_Project.Form1
+  fullName: Medium_Scale_Engineering_Project.Form1
+  nameWithType: Form1
+- uid: Medium_Scale_Engineering_Project.Form1.#ctor
+  name: Form1()
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Form1.html#Medium_Scale_Engineering_Project_Form1__ctor
+  commentId: M:Medium_Scale_Engineering_Project.Form1.#ctor
+  name.vb: New()
+  fullName: Medium_Scale_Engineering_Project.Form1.Form1()
+  fullName.vb: Medium_Scale_Engineering_Project.Form1.New()
+  nameWithType: Form1.Form1()
+  nameWithType.vb: Form1.New()
+- uid: Medium_Scale_Engineering_Project.Form1.#ctor*
+  name: Form1
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Form1.html#Medium_Scale_Engineering_Project_Form1__ctor_
+  commentId: Overload:Medium_Scale_Engineering_Project.Form1.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Medium_Scale_Engineering_Project.Form1.Form1
+  fullName.vb: Medium_Scale_Engineering_Project.Form1.New
+  nameWithType: Form1.Form1
+  nameWithType.vb: Form1.New
+- uid: Medium_Scale_Engineering_Project.Form1.Dispose(System.Boolean)
+  name: Dispose(bool)
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Form1.html#Medium_Scale_Engineering_Project_Form1_Dispose_System_Boolean_
+  commentId: M:Medium_Scale_Engineering_Project.Form1.Dispose(System.Boolean)
+  name.vb: Dispose(Boolean)
+  fullName: Medium_Scale_Engineering_Project.Form1.Dispose(bool)
+  fullName.vb: Medium_Scale_Engineering_Project.Form1.Dispose(Boolean)
+  nameWithType: Form1.Dispose(bool)
+  nameWithType.vb: Form1.Dispose(Boolean)
+- uid: Medium_Scale_Engineering_Project.Form1.Dispose*
+  name: Dispose
+  href: docfx_project/api/Medium_Scale_Engineering_Project.Form1.html#Medium_Scale_Engineering_Project_Form1_Dispose_
+  commentId: Overload:Medium_Scale_Engineering_Project.Form1.Dispose
+  isSpec: "True"
+  fullName: Medium_Scale_Engineering_Project.Form1.Dispose
+  nameWithType: Form1.Dispose
